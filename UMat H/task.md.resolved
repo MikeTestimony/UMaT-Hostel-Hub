@@ -1,0 +1,33 @@
+# UMaT Hostels Hub Task List
+
+## Planning
+- [x] Create Implementation Plan
+- [x] Create Task List
+
+## Setup
+- [/] Create project directory (`umat-hostels-hub`)
+- [/] Initialize Vite + React project using vanilla CSS
+- [ ] Install necessary dependencies (e.g., `lucide-react` for icons)
+- [ ] Clean up default Vite boilerplate
+
+## Core Styles & Assets
+- [ ] Setup `index.css` with UMaT color palette (Green, Gold, White)
+- [ ] Define global CSS variables, typography (Google Fonts), and utility animation classes
+- [ ] Create mock data structure for 12 hostels and testimonials
+
+## Components Construction
+- [x] Build `Navbar` and `Footer` 
+- [x] Build `HeroSection` with search/filters
+- [x] Build reusable `HostelCard` 
+- [x] Build `FeaturedHostels` Grid (displaying 6 cards)
+- [x] Build `WhyChooseUs` Section
+- [x] Build `Testimonials` Section
+- [x] Build `BookingFlow` Section (4-step visual guide)
+- [x] Build `FAQ` Section (Accordion)
+- [x] Build `HostelDetails` Template (View/Modal for room types & booking)
+
+## Integration & Polish
+- [x] Assemble Landing Page layout
+- [x] Ensure mobile responsiveness across all sections (Mobile-first CSS)
+- [x] Implement smooth micro-interactions (hover states, active states, transitions)
+- [x] Verify functionality, aesthetics, and layout precision

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMaT Hostels Hub - Find Your Ideal Hostel in UMaT, Tarkwa</title>
+    <meta name="description"
+        content="Search, compare, and book verified student hostels around UMaT, Tarkwa with ease.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for UI -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-green">UMaT</span> <span class="logo-gold">Hostels Hub</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="hostels.html" class="nav-link">Hostels</a>
+                <a href="booking.html" class="nav-link">Booking</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Find Your Ideal Hostel in<br>UMaT, Tarkwa</h1>
+                <p>Search, compare, and book verified student hostels with ease.</p>
+
+                <!-- Search Container -->
+                <div class="search-container">
+                    <form class="search-form" id="searchForm">
+                        <div class="search-row top-row">
+                            <div class="input-group wide">
+                                <i class="ph ph-magnifying-glass input-icon"></i>
+                                <input type="text" placeholder="Search by hostel name or area..."
+                                    class="search-input" />
+                            </div>
+                            <div class="input-group">
+                                <select class="search-select">
+                                    <option value="">Price: Any</option>
+                                    <option value="low">Under GHS 2000</option>
+                                    <option value="med">GHS 2000 - 3500</option>
+                                    <option value="high">Above GHS 3500</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="search-row bottom-row">
+                            <div class="input-group wide">
+                                <select class="search-select">
+                                    <option value="">Room type</option>
+                                    <option value="1">1 in a room</option>
+                                    <option value="2">2 in a room</option>
+                                    <option value="3">3 in a room</option>
+                                    <option value="4">4 in a room</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary search-btn">
+                                <i class="ph-bold ph-magnifying-glass"></i> Search
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="hero-actions">
+                    <button class="btn btn-primary shadow-hover">
+                        <i class="ph-bold ph-buildings"></i> Search Hostels
+                    </button>
+                    <button class="btn btn-white-ghost shadow-hover">
+                        <i class="ph-bold ph-fire"></i> View Popular Hostels
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Hostels Section -->
+        <section class="featured-hostels">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="text-green">Featured hostels</span></h2>
+                </div>
+
+                <div class="hostel-grid" id="hostelGrid">
+                    <!-- Cards will be populated dynamically by JavaScript -->
+                </div>
+            </div>
+        </section>
+        <!-- Why Choose Us -->
+        <section class="why-choose-us bg-light">
+            <div class="container">
+                <div class="section-center-header">
+                    <h2>Why Book With Us?</h2>
+                    <p>We make finding the right hostel around UMaT stress-free</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="ph ph-shield-check"></i></div>
+                        <h3>Verified Listings</h3>
+                        <p>All hostels are verified by our team to guarantee your safety and value for money.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="ph ph-coins"></i></div>
+                        <h3>No Hidden Fees</h3>
+                        <p>What you see is what you pay. No surprising agent fees or hidden charges.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="ph ph-lightning"></i></div>
+                        <h3>Fast Booking</h3>
+                        <p>Secure your room in minutes with our streamlined booking process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Flow -->
+        <section class="booking-flow">
+            <div class="container">
+                <div class="section-center-header">
+                    <h2>How It Works</h2>
+                    <p>Book your ideal room in 4 simple steps</p>
+                </div>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-num">1</div>
+                        <h3>Search</h3>
+                        <p>Find hostels by name, area, or price range</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step">
+                        <div class="step-num">2</div>
+                        <h3>Compare</h3>
+                        <p>Review amenities, room types, and prices</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step">
+                        <div class="step-num">3</div>
+                        <h3>Select</h3>
+                        <p>Choose your preferred room and bed space</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step">
+                        <div class="step-num">4</div>
+                        <h3>Book</h3>
+                        <p>Pay securely and get instant confirmation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials bg-light">
+            <div class="container">
+                <div class="section-center-header">
+                    <h2>Student Stories</h2>
+                    <p>Hear from UMaT students who found their perfect stay</p>
+                </div>
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container max-w-md">
+                <div class="section-center-header">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Are the hostel pictures authentic?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes, all verified hostels are visited by our team and the pictures are 100% authentic and
+                                recent.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>How do I pay for my room?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>You can pay securely via Mobile Money or Bank Transfer through our platform. Some hostels
+                                also accept direct deposits.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Can I view the hostel before booking?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes, you can schedule a physical tour. The contact details of the manager are available
+                                on the hostel details page.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-green text-white">UMaT</span> <span class="logo-gold">Hostels Hub</span>
+                    </a>
+                    <p>Making student accommodation searching stress-free and reliable around the UMaT campus.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Hostels</a></li>
+                        <li><a href="#">How it Works</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="ph ph-phone"></i> +233 50 000 0000</li>
+                        <li><i class="ph ph-envelope"></i> info@umathostels.com</li>
+                        <li><i class="ph ph-map-pin"></i> Tarkwa, Ghana</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UMaT Hostels Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
